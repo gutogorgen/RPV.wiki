@@ -1,7 +1,1 @@
-` function alert(value) {
- alert(value)
-}
- `
-***
-biniuniniu
-***
+![My Unicorn](https://github.com/unicorn.png).
